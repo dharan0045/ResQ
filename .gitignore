@@ -1,0 +1,134 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+*.tmp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+**/build/
+**/dist/
+**/out/
+**/cmake-build-*/
+/coverage/
+
+# Other dependency folders, virtual environments, and caches
+**/node_modules/
+**/.venv/
+**/venv/
+**/env/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.cache/
+**/Pods/
+**/model_cache/
+**/models_cache/
+**/checkpoints/
+**/checkpoint/
+/models/
+
+# Machine-specific Flutter/Android configuration
+/android/local.properties
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+/ios/Flutter/ephemeral/
+/macos/Flutter/ephemeral/
+
+# Local secrets and signing credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+!.env.*.example
+!.env.*.sample
+!.env.*.template
+/secrets/
+/android/key.properties
+credentials.json
+*service-account*.json
+*.jks
+*.keystore
+*.mobileprovision
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Local databases and private data (keep sanitized fixtures/templates trackable)
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+**/local_data/
+**/private_data/
+**/data/local/
+**/data/private/
+
+# Local model weights, checkpoints, and caches are not suitable for regular Git hosting.
+/assets/models/**
+!/assets/models/
+!/assets/models/**/
+!/assets/models/**/Modelfile
+!/assets/models/**/README*
+!/assets/models/**/*.md
+!/assets/models/**/*.sh
+!/assets/models/**/*.py
+!/assets/models/**/*.ps1
+!/assets/models/**/*.bat
+**/*.gguf
+**/*.ggml
+**/*.safetensors
+**/*.pt
+**/*.pth
+**/*.ckpt
+**/*.onnx
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Native build and IDE output
+**/.gradle/
+**/DerivedData/
+**/.cxx/
+**/xcuserdata/
+*.xcuserstate
+
+# Widget Preview related
+.widget_preview/

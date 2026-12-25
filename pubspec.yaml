@@ -1,0 +1,26 @@
+name: disaster_ai
+description: 100% Offline Edge-AI Disaster Response Assistant
+
+# Add this block immediately to fix the build failure:
+environment:
+  sdk: '>=3.13.0 <4.0.0'
+  flutter: '>=3.16.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # The true dedicated Android llama.cpp native binding engine
+  llama_flutter_android: ^0.2.6
+  path_provider: ^2.1.1
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/knowledge.json
+    - assets/models/model.gguf
